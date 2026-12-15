@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "mel_roformer_guitar",
+  "display_name": "Mel-Band RoFormer (Guitar / becruily)",
+  "architecture": "MelBandRoFormer",
+  "target_instrument": "Guitar",
+  "description": "Mel-Band RoFormer (Guitar / becruily) (Mel-Band RoFormer ONNX model for guitar)",
+  "descriptions": {
+    "ja": "Mel-Band RoFormer (Guitar / becruily)（Mel-Band RoFormer ONNX モデル / 対象: guitar）",
+    "en": "Mel-Band RoFormer (Guitar / becruily) (Mel-Band RoFormer ONNX model for guitar)",
+    "zh": "Mel-Band RoFormer (Guitar / becruily)（Mel-Band RoFormer ONNX 模型 / 目标音轨: guitar）"
+  },
+  "io_mode": "waveform",
+  "sample_rate": 44100,
+  "channels": 2,
+  "chunk_size": 485100,
+  "default_overlap_ratio": 0.5,
+  "window_type": "fade_linear",
+  "input_tensor_name": "input",
+  "output_tensor_name": "output",
+  "output_layout": "B_C_T",
+  "stems": [
+    "guitar"
+  ],
+  "derive_residual_stem": true,
+  "residual_stem_name": "other",
+  "stft": {
+    "n_fft": 2048,
+    "hop_length": 441,
+    "win_length": 2048,
+    "window": "hann",
+    "center": true,
+    "pad_mode": "reflect",
+    "normalized": false
+  },
+  "normalization": {
+    "enabled": false,
+    "epsilon": 1e-08
+  },
+  "sha256": "058a47f76c07a31dcf4042f30c0842dad0ae60716233871be1abfa7e0d0f40cb",
+  "external_data_file": "mel_roformer_guitar.onnx.data",
+  "external_data_sha256": "802f91c7d354a9fb68d1a4548b22032354bd18ee947e0ba0a2abe9b87978cb55"
+}

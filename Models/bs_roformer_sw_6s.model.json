@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "bs_roformer_sw_6s",
+  "display_name": "BS-RoFormer SW (Bass + Drums + Piano / 6 Stems / jarredou)",
+  "architecture": "BsRoFormer",
+  "target_instrument": "all",
+  "description": "BS-RoFormer SW (6 Stems / jarredou) (BS-RoFormer ONNX model for bass, drums, other, vocals, guitar, piano)",
+  "descriptions": {
+    "ja": "BS-RoFormer SW (6 Stems / jarredou)（BS-RoFormer ONNX モデル / 対象: bass, drums, other, vocals, guitar, piano）",
+    "en": "BS-RoFormer SW (6 Stems / jarredou) (BS-RoFormer ONNX model for bass, drums, other, vocals, guitar, piano)",
+    "zh": "BS-RoFormer SW (6 Stems / jarredou)（BS-RoFormer ONNX 模型 / 目标音轨: bass, drums, other, vocals, guitar, piano）"
+  },
+  "io_mode": "waveform",
+  "sample_rate": 44100,
+  "channels": 2,
+  "chunk_size": 588800,
+  "default_overlap_ratio": 0.5,
+  "window_type": "fade_linear",
+  "input_tensor_name": "input",
+  "output_tensor_name": "output",
+  "output_layout": "B_S_C_T",
+  "stems": [
+    "bass",
+    "drums",
+    "other",
+    "vocals",
+    "guitar",
+    "piano"
+  ],
+  "derive_residual_stem": false,
+  "residual_stem_name": "instrumental",
+  "stft": {
+    "n_fft": 2048,
+    "hop_length": 512,
+    "win_length": 2048,
+    "window": "hann",
+    "center": true,
+    "pad_mode": "reflect",
+    "normalized": false
+  },
+  "normalization": {
+    "enabled": false,
+    "epsilon": 1e-08
+  },
+  "sha256": "fbab90253a0f5c46abfe6feddedfa9935fc1b45722131363761a5c37a47e6e0f",
+  "external_data_file": "bs_roformer_sw_6s.onnx.data",
+  "external_data_sha256": "a8846f05e553743897ff3cb984d8bcfc0550f91114533a44da0893a0288a1f93"
+}
