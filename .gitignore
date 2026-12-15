@@ -1,0 +1,23 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# AI Models & Weights (GitHub Releases で配布するため除外)
+*.onnx
+*.onnx.data
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+Tools/convert_to_onnx/exported/
+Tools/convert_to_onnx/raw_models/
+Tools/convert_to_onnx/msst_repo/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc

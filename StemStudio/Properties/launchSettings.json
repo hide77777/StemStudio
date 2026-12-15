@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "StemStudio (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "StemStudio (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

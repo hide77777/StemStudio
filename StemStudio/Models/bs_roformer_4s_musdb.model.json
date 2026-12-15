@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "bs_roformer_4s_musdb",
+  "display_name": "BS-RoFormer (Bass / 4 Stems / MUSDB18HQ)",
+  "architecture": "BsRoFormer",
+  "target_instrument": "all",
+  "description": "BS-RoFormer (4 Stems / MUSDB18HQ) (BS-RoFormer ONNX model for drums, bass, other, vocals)",
+  "descriptions": {
+    "ja": "BS-RoFormer (4 Stems / MUSDB18HQ)（BS-RoFormer ONNX モデル / 対象: drums, bass, other, vocals）",
+    "en": "BS-RoFormer (4 Stems / MUSDB18HQ) (BS-RoFormer ONNX model for drums, bass, other, vocals)",
+    "zh": "BS-RoFormer (4 Stems / MUSDB18HQ)（BS-RoFormer ONNX 模型 / 目标音轨: drums, bass, other, vocals）"
+  },
+  "io_mode": "waveform",
+  "sample_rate": 44100,
+  "channels": 2,
+  "chunk_size": 485100,
+  "default_overlap_ratio": 0.5,
+  "window_type": "fade_linear",
+  "input_tensor_name": "input",
+  "output_tensor_name": "output",
+  "output_layout": "B_S_C_T",
+  "stems": [
+    "drums",
+    "bass",
+    "other",
+    "vocals"
+  ],
+  "derive_residual_stem": false,
+  "residual_stem_name": "instrumental",
+  "stft": {
+    "n_fft": 2048,
+    "hop_length": 441,
+    "win_length": 2048,
+    "window": "hann",
+    "center": true,
+    "pad_mode": "reflect",
+    "normalized": false
+  },
+  "normalization": {
+    "enabled": false,
+    "epsilon": 1e-08
+  },
+  "sha256": "74af55d9d53e941446703066b21754d6012fcd0e6f2261f17e72f8b9ec8e3f3d",
+  "external_data_file": "bs_roformer_4s_musdb.onnx.data",
+  "external_data_sha256": "28c913bf0ff56edbbef5bcb039157b14c08bba0e4abccf301aa1d9fc9e90c0ca"
+}

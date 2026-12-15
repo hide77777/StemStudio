@@ -1,0 +1,16 @@
+# StemStudio Phase 2 ONNX 変換・検証ツール 依存パッケージ
+# PyTorch は環境（CUDA バージョン）に合わせて公式サイトのコマンドで先にインストールすることを推奨します。
+torch>=2.2.0
+onnx>=1.16.0
+onnxruntime-gpu>=1.18.0
+# CPU のみの環境では上記 onnxruntime-gpu の代わりに onnxruntime>=1.18.0 を使用してください。
+onnxconverter-common>=1.14.0
+numpy>=1.26.0
+PyYAML>=6.0.1
+soundfile>=0.12.1
+einops>=0.8.0
+rotary-embedding-torch>=0.6.0
+beartype>=0.18.0
+librosa>=0.10.1
+ml-collections>=0.1.1
+
